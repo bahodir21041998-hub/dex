@@ -210,9 +210,9 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 <script>
 /* No server: every answer below is encrypted with its own code (PBKDF2 + AES-GCM), so neither the codes nor the
    texts can be read from this file. Written by build.mjs; change codes and texts there, not here. */
-const LOCKS = {"salt":"FQ4Hnbk0t4PLzJ7Cuozzng==","n":600000,"items":[["WjCOB01iGooNbT3L","FSUOJbXZMoHwOYWOi0XwCJIJc7jQ0HXeVKRD3ZKO/utdfv/7c2OlNqf7OUH2Faht6kzkBjtwj4s8OeNibPERkGKFJR9DwW/nzAjXui13IzW/RNiVO6CG0Ou7K2rm3UNbk0NdP3S6SJI2Af3zeEYm+BfMKxJvGzABZ55ne1IbTeC07aPsgk8CqqOQYtZvbFt5oiJ22sfl5nGXlLBBOihWOntxRto4PPAe/LDp55eJoVej/L5q5uLRamhoPp3gd+4S5rpKfAHTslrz/b5WiNcwD7uaxjPxZamnzfGyDchP6wAiZKu+IofQn1og091k2bWhd8XCiTtYjRq+jTDGcQMWcEr8/0SmsNz95AwkQfY5ACKvVxIwJ3mP1M52iyClHKIZYHbMDucSKy+42GAU6c8VUhXIsBP61WMLhGsDvxZbCtLv8pYE1I72cE8ieBDtuoAsGA0AKiCVebG3Ow=="]]};
+const LOCKS = {"salt":"Crgxw5ERai3WQkDxv2n80w==","n":600000,"items":[["0SdkQNFoChUxWYJd","EMMw9aStrGrP4eDfh1rgnzlTOZmnwsAJZ790tF5mzSCd7gXPC+cXKKYKxOVHrWXUVuTOe9fmyPl7AWFvk3RsnJKGoOGgL1i73bikgO+drMe9w0f8v/RS4fc98FBeJCbjXg+qj/O5J9/4Xgi4A4TSg+gp7r9UaYAGqajte/Y+zfk6UwsUu49Hu0MSsKFKrReb+V/6/HKVaYnkqq20msM1Ze9iBDbxvY/mct1aCrzR+vDj4Md2iKKztJfL8s6s9MphDZMqB6o+LKKJDev5KO65tDgnG5sh8oTSt+5iB8LxRuKiFlaD0kpPOVE4Ef/vlVgr9HBPBcC4oNMWUve1/jjRy1W1s7t1W92/TSD4RS6nrrFmHuu9uzhOxp7GrmSfXX1/ZjkGH9t65spcMIwY5o3udDzELbE7aO38V3Q+oDAohL3LM5yprvmNQxzWqC+VV0YaQm+mtwCnV2xvQg=="]]};
 const FINISHED_NOW = false;
-const JUDGE = "";                      // hakam.gs on Google: says who was first. Empty = test mode
+const JUDGE = "https://script.google.com/macros/s/AKfycbzdtCNfFFLZvassaLB_1l9Q-a1MjQPjufjFLzckJnSD6nenyWKXpn2YQz9ak3MsSuxO/exec";                      // hakam.gs on Google: says who was first. Empty = test mode
 
 async function askJudge(phrase) {
   if (!JUDGE) return { place: "first", code: "SINOV" };
@@ -407,7 +407,7 @@ function show(r) {
   state(r.result); result.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
   if (r.result === "gift") confetti();
 }
-const LATE = { result: "finished", title: "Bir qadam kech qolding", text: "Jumla to‘g‘ri, lekin sendan oldin ulgurishdi. Keyingi o‘yinda omad!" };
+const LATE = { result: "finished", title: "Afsuski, kech qoldingiz", text: "Jumla to‘g‘ri, lekin sovg‘ani sizdan oldin boshqa ishtirokchi olib bo‘ldi. Keyingi o‘yinda omad!" };
 const FINISHED = { result: "finished", title: "Sovg‘a egasini topdi", text: "Keyingi o‘yinda omad!" };
 
 form.addEventListener("submit", async e => {
